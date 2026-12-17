@@ -1,0 +1,54 @@
+# Python runtime / Python运行文件
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE files / 开发环境文件
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Downloaded market data / 下载的金融数据
+MarketHistory*/
+*.xlsx
+*.csv
+
+# SQLite database / SQLite数据库
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite
+*.db
+
+# Local cache / 本地缓存
+eastmoney_index_catalog_cache.json
+.cache/
+*.tmp
+
+# Build files / 构建文件
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Local configuration / 本地配置
+.env
+.env.*
+!.env.example
+*.log
+
+# Operating system files / 操作系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test cache / 测试缓存
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
